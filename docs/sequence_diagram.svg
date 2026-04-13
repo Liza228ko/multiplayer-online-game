@@ -1,0 +1,48 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#ffffff" />
+  
+  <!-- Lifelines -->
+  <line x1="100" y1="50" x2="100" y2="550" stroke="#333" stroke-width="2" />
+  <line x1="400" y1="50" x2="400" y2="550" stroke="#333" stroke-width="2" />
+  <line x1="700" y1="50" x2="700" y2="550" stroke="#333" stroke-width="2" />
+  
+  <text x="100" y="40" font-family="monospace" font-size="14" text-anchor="middle" font-weight="bold">Host (A)</text>
+  <text x="400" y="40" font-family="monospace" font-size="14" text-anchor="middle" font-weight="bold">Lobby Server</text>
+  <text x="700" y="40" font-family="monospace" font-size="14" text-anchor="middle" font-weight="bold">Guest (B)</text>
+
+  <!-- Steps -->
+  <!-- 1. Create Room -->
+  <path d="M 100 100 L 400 100" stroke="#007bff" stroke-width="2" marker-end="url(#arrow-blue)" />
+  <text x="250" y="90" font-family="monospace" font-size="12" text-anchor="middle" fill="#007bff">Create Room ("ProGame")</text>
+  
+  <!-- 2. Join Room -->
+  <path d="M 700 150 L 400 150" stroke="#28a745" stroke-width="2" marker-end="url(#arrow-green)" />
+  <text x="550" y="140" font-family="monospace" font-size="12" text-anchor="middle" fill="#28a745">Join Room ("ProGame")</text>
+
+  <!-- 3. IP Handshake -->
+  <path d="M 400 200 L 700 200" stroke="#dc3545" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrow-red)" />
+  <text x="550" y="190" font-family="monospace" font-size="12" text-anchor="middle" fill="#dc3545">Send Host IP:Port</text>
+
+  <!-- 4. Start Command -->
+  <path d="M 100 250 L 400 250" stroke="#007bff" stroke-width="2" marker-end="url(#arrow-blue)" />
+  <text x="250" y="240" font-family="monospace" font-size="12" text-anchor="middle" fill="#007bff">"start game"</text>
+
+  <!-- 5. Launch Subprocess -->
+  <rect x="80" y="280" width="40" height="200" fill="#e9ecef" stroke="#dee2e6" />
+  <text x="60" y="380" font-family="monospace" font-size="12" text-anchor="middle" transform="rotate(-90 60 380)">Subprocess (Game)</text>
+  
+  <rect x="680" y="280" width="40" height="200" fill="#e9ecef" stroke="#dee2e6" />
+  <text x="740" y="380" font-family="monospace" font-size="12" text-anchor="middle" transform="rotate(90 740 380)">Subprocess (Game)</text>
+
+  <!-- 6. Direct P2P -->
+  <path d="M 680 350 L 120 350" stroke="#fd7e14" stroke-width="3" marker-end="url(#arrow-orange)" />
+  <text x="400" y="340" font-family="monospace" font-size="14" text-anchor="middle" fill="#fd7e14" font-weight="bold">Direct TCP Game Data</text>
+
+  <!-- Arrows -->
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#007bff" /></marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#28a745" /></marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#dc3545" /></marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#fd7e14" /></marker>
+  </defs>
+</svg>
